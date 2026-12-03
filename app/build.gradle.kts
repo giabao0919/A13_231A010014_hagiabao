@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "vn.edu.vhu.ltdd.a12sqlite"
+    namespace = "vn.edu.vhu.ltdd.a13crud"
     compileSdk {
         version = release(37)
     }
